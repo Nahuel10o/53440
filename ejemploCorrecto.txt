@@ -1,0 +1,4 @@
+funcion print()
+{
+    imprimir ("hello");
+}

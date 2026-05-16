@@ -1,0 +1,4 @@
+funcion procesar() {
+    variable mi_texto;
+    mi_texto = reemplazar("hola", "adiós");
+}

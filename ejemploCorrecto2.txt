@@ -1,0 +1,5 @@
+funcion concatenar() {
+    variable temp = "Hello";
+    temp = temp + " ,Word!" ;
+    imprimir(temp);
+}

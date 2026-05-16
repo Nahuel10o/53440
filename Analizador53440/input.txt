@@ -1,0 +1,4 @@
+funcion saludar()
+{
+    imprimir("Hola, soy un traductor de codigo.");
+}
